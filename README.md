@@ -26,9 +26,18 @@
   指向它（如 Nginx `error_page 404 /404.html;`）。
 - `en.html` 为英文落地页（`lang="en"`），目前导航/页脚仍为中文，属半成品。
 
+## 定位与叙事（已统一）
+
+全站已统一到 **RunWorld Global Expansion Operations（出海落地运营）** 叙事：
+人 / 钱 / 合规 / 运营四柱 + 三大产品（出海落地诊断 → 国家落地包 → 本地运营托管）+
+中国 ⇌ 美国旗舰双向通道 + 服务边界（RunWorld 主协调、持牌本地伙伴执行）+
+品牌矩阵（RunWorld / RampingUp / Officeasy / First Impression）。导航、页脚、首页、
+服务页、国家落地包、国别页与服务子页均已对齐。
+
 ## 入口文件
 
-- 首页：`index.html`
+- 旗舰落地页：`global-expansion-operations.html`（自包含设计，单文件内联样式）
+- 首页：`index.html`（多页站点，沿用 `assets/style.css`）
 - 样式：`assets/style.css`
 - 脚本：`assets/script.js`
 

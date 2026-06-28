@@ -7,6 +7,13 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- 旗舰落地页 -->
+  <url>
+    <loc>https://runworld.cn/global-expansion-operations.html</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
   <!-- 核心功能页 -->
   <url>
     <loc>https://runworld.cn/services.html</loc>
